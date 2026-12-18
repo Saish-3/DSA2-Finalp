@@ -1,0 +1,4 @@
+Python 3.13.5; Linux-6.18.64-x86_64-with-glibc2.41; processor not reported
+Benchmark seed: 20261210
+DP repetitions: 7; exhaustive repetitions: 3; statistic: median.
+Memory: peak traced Python allocation via tracemalloc, not total process RSS.
